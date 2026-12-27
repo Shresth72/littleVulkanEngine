@@ -1,0 +1,28 @@
+Language: Cpp
+BasedOnStyle: LLVM
+
+# Indentation: 2 spaces, namespace contents indented one level
+IndentWidth: 2
+TabWidth: 2
+UseTab: Never
+NamespaceIndentation: All
+
+# Long lines: wide enough to keep assignments and ctor init lists on one line
+ColumnLimit: 120
+BreakBeforeBraces: Attach
+PointerAlignment: Right
+
+# Function parameters: when a signature doesn't fit on one line, put one
+# parameter per line and the closing paren on its own line
+AlignAfterOpenBracket: BlockIndent
+BinPackParameters: false
+AllowAllParametersOfDeclarationOnNextLine: false
+ContinuationIndentWidth: 4
+
+# Keep constructor initializer lists on the same line as the signature
+PackConstructorInitializers: CurrentLine
+
+# Misc
+AllowShortFunctionsOnASingleLine: Empty
+FixNamespaceComments: true
+SortIncludes: false

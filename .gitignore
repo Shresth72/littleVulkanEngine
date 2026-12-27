@@ -1,0 +1,25 @@
+# Build outputs
+a.out
+*.out
+*.o
+*.obj
+*.a
+*.so
+build/
+cmake-build-*/
+
+# Compiled shaders
+*.spv
+
+# Local environment / machine-specific config
+.env
+
+# Editor and tooling
+.vscode/
+.idea/
+.cache/
+compile_commands.json
+*.swp
+*.swo
+*~
+.DS_Store
